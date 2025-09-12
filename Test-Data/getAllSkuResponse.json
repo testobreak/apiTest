@@ -1,0 +1,247 @@
+[
+    {
+        "site_size": "0-1 Ha",
+        "pricing": [
+            {
+                "id": "4d6d7eab-0cb8-43d3-a105-1518aacc61ad",
+                "sku_code": "P1_V2",
+                "sku_name": "Quick BNG Assessment",
+                "description": "Perfect for initial scenario planning and basic assessments",
+                "features": [
+                    "<strong>AI enabled</strong> Biodiversity Assessment",
+                    "Preliminary Biodiversity Report",
+                    "BNG scenario planning"
+                ],
+                "display_price": "£249 / project",
+                "price": 249.0
+            },
+            {
+                "id": "11ee4150-ba4d-4b46-836c-a596dad36ce9",
+                "sku_code": "P2_V2",
+                "sku_name": "End to End BNG Compliance",
+                "description": "Complete solution with your own ecologist",
+                "features": [
+                    "All <strong>Quick BNG Assessment</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> Mobile App",
+                    "BNG Condition Assessment",
+                    "Draft BNG Metric & Reports",
+                    "BNG Plan Execution",
+                    "Draft HMMP Report & BNG Plan Monitoring"
+                ],
+                "display_price": "£599 / project",
+                "price": 599.0
+            },
+            {
+                "id": "313c938f-7c66-457c-b864-3e1f98ae56aa",
+                "sku_code": "P3_V2",
+                "sku_name": "Premium BNGAi Solution",
+                "description": "Partner with expert <strong>BNGAi Ecologist</strong> to achieve full compliance",
+                "features": [
+                    "All <strong>ProCompliance</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> mobile app by a <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "BNG Planning by expert <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "<strong>Submission-ready</strong> BNG metric & report",
+                    "<strong>Submission-ready</strong> HMMP report & BNG Plan monitoring"
+                ],
+                "display_price": "£1,499 / project",
+                "price": 1499.0
+            }
+        ]
+    },
+    {
+        "site_size": "1-5 Ha",
+        "pricing": [
+            {
+                "id": "5cd68546-cd34-497a-ac4f-d9cbba08348c",
+                "sku_code": "P1_V2",
+                "sku_name": "Quick BNG Assessment",
+                "description": "Perfect for initial scenario planning and basic assessments",
+                "features": [
+                    "<strong>AI enabled</strong> Biodiversity Assessment",
+                    "Preliminary Biodiversity Report",
+                    "BNG scenario planning"
+                ],
+                "display_price": "£299 / project",
+                "price": 299.0
+            },
+            {
+                "id": "ab2697c4-9104-4d70-80c7-15c7f4d598c2",
+                "sku_code": "P2_V2",
+                "sku_name": "End to End BNG Compliance",
+                "description": "Complete solution with your own ecologist",
+                "features": [
+                    "All <strong>Quick BNG Assessment</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> Mobile App",
+                    "BNG Condition Assessment",
+                    "Draft BNG Metric & Reports",
+                    "BNG Plan Execution",
+                    "Draft HMMP Report & BNG Plan Monitoring"
+                ],
+                "display_price": "£849 / project",
+                "price": 849.0
+            },
+            {
+                "id": "25de765a-3974-4103-b39e-564283fffbef",
+                "sku_code": "P3_V2",
+                "sku_name": "Premium BNGAi Solution",
+                "description": "Partner with expert <strong>BNGAi Ecologist</strong> to achieve full compliance",
+                "features": [
+                    "All <strong>ProCompliance</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> mobile app by a <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "BNG Planning by expert <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "<strong>Submission-ready</strong> BNG metric & report",
+                    "<strong>Submission-ready</strong> HMMP report & BNG Plan monitoring"
+                ],
+                "display_price": "£1,999 / project",
+                "price": 1999.0
+            }
+        ]
+    },
+    {
+        "site_size": "5-10 Ha",
+        "pricing": [
+            {
+                "id": "29498051-c7ec-4031-80ce-ca47cb226ee3",
+                "sku_code": "P1_V2",
+                "sku_name": "Quick BNG Assessment",
+                "description": "Perfect for initial scenario planning and basic assessments",
+                "features": [
+                    "<strong>AI enabled</strong> Biodiversity Assessment",
+                    "Preliminary Biodiversity Report",
+                    "BNG scenario planning"
+                ],
+                "display_price": "£399 / project",
+                "price": 399.0
+            },
+            {
+                "id": "7fc5cc8a-b37d-40e8-b742-02c906a4647b",
+                "sku_code": "P2_V2",
+                "sku_name": "End to End BNG Compliance",
+                "description": "Complete solution with your own ecologist",
+                "features": [
+                    "All <strong>Quick BNG Assessment</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> Mobile App",
+                    "BNG Condition Assessment",
+                    "Draft BNG Metric & Reports",
+                    "BNG Plan Execution",
+                    "Draft HMMP Report & BNG Plan Monitoring"
+                ],
+                "display_price": "£1,049 / project",
+                "price": 1049.0
+            },
+            {
+                "id": "672c0149-3ed8-4fa9-a278-8d84cc7fe2d0",
+                "sku_code": "P3_V2",
+                "sku_name": "Premium BNGAi Solution",
+                "description": "Partner with expert <strong>BNGAi Ecologist</strong> to achieve full compliance",
+                "features": [
+                    "All <strong>ProCompliance</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> mobile app by a <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "BNG Planning by expert <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "<strong>Submission-ready</strong> BNG metric & report",
+                    "<strong>Submission-ready</strong> HMMP report & BNG Plan monitoring"
+                ],
+                "display_price": "£2,499 / project",
+                "price": 2499.0
+            }
+        ]
+    },
+    {
+        "site_size": "10-30 Ha",
+        "pricing": [
+            {
+                "id": "427a3d8d-c0ea-4700-8eea-7effe31a00cc",
+                "sku_code": "P1_V2",
+                "sku_name": "Quick BNG Assessment",
+                "description": "Perfect for initial scenario planning and basic assessments",
+                "features": [
+                    "<strong>AI enabled</strong> Biodiversity Assessment",
+                    "Preliminary Biodiversity Report",
+                    "BNG scenario planning"
+                ],
+                "display_price": "£649 / project",
+                "price": 649.0
+            },
+            {
+                "id": "52c47f88-a0bc-48d8-bda0-b0c9ddeaf1c9",
+                "sku_code": "P2_V2",
+                "sku_name": "End to End BNG Compliance",
+                "description": "Complete solution with your own ecologist",
+                "features": [
+                    "All <strong>Quick BNG Assessment</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> Mobile App",
+                    "BNG Condition Assessment",
+                    "Draft BNG Metric & Reports",
+                    "BNG Plan Execution",
+                    "Draft HMMP Report & BNG Plan Monitoring"
+                ],
+                "display_price": "£1,599 / project",
+                "price": 1599.0
+            },
+            {
+                "id": "b41b953a-c4a3-4cd5-aa57-357bb7532a7d",
+                "sku_code": "P3_V2",
+                "sku_name": "Premium BNGAi Solution",
+                "description": "Partner with expert <strong>BNGAi Ecologist</strong> to achieve full compliance",
+                "features": [
+                    "All <strong>ProCompliance</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> mobile app by a <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "BNG Planning by expert <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "<strong>Submission-ready</strong> BNG metric & report",
+                    "<strong>Submission-ready</strong> HMMP report & BNG Plan monitoring"
+                ],
+                "display_price": "£3,999 / project",
+                "price": 3999.0
+            }
+        ]
+    },
+    {
+        "site_size": "30-50 Ha",
+        "pricing": [
+            {
+                "id": "e2ca59f8-1ac5-4243-b18c-fd21b4dcd981",
+                "sku_code": "P1_V2",
+                "sku_name": "Quick BNG Assessment",
+                "description": "Perfect for initial scenario planning and basic assessments",
+                "features": [
+                    "<strong>AI enabled</strong> Biodiversity Assessment",
+                    "Preliminary Biodiversity Report",
+                    "BNG scenario planning"
+                ],
+                "display_price": "£999 / project",
+                "price": 999.0
+            },
+            {
+                "id": "87c2e8fa-5e82-4c0c-a3b6-cf90a39c0b5a",
+                "sku_code": "P2_V2",
+                "sku_name": "End to End BNG Compliance",
+                "description": "Complete solution with your own ecologist",
+                "features": [
+                    "All <strong>Quick BNG Assessment</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> Mobile App",
+                    "BNG Condition Assessment",
+                    "Draft BNG Metric & Reports",
+                    "BNG Plan Execution",
+                    "Draft HMMP Report & BNG Plan Monitoring"
+                ],
+                "display_price": "£2,499 / project",
+                "price": 2499.0
+            },
+            {
+                "id": "26b28916-449f-4330-b85c-08b6053aa509",
+                "sku_code": "P3_V2",
+                "sku_name": "Premium BNGAi Solution",
+                "description": "Partner with expert <strong>BNGAi Ecologist</strong> to achieve full compliance",
+                "features": [
+                    "All <strong>ProCompliance</strong> features",
+                    "Field assessment using BNGAi Survey<sup>TM</sup> mobile app by a <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "BNG Planning by expert <strong>BNGAi<sup>TM</sup> Ecologist</strong>",
+                    "<strong>Submission-ready</strong> BNG metric & report",
+                    "<strong>Submission-ready</strong> HMMP report & BNG Plan monitoring"
+                ],
+                "display_price": "£5,999 / project",
+                "price": 5999.0
+            }
+        ]
+    }
+]

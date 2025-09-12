@@ -1,0 +1,25 @@
+# OS/IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Build outputs
+target/
+build/
+
+# Test artifacts / reports
+surefire-reports/
+failsafe-reports/
+allure-results/
+allure-report/
+reports/
+logs/
+*.log
+
+# Local env
+.env
+*.local.properties
