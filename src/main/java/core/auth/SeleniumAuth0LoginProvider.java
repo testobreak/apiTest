@@ -22,13 +22,19 @@ public class SeleniumAuth0LoginProvider implements TokenProvider {
         WebDriverManager.chromedriver().setup();
 
         ChromeOptions opts = new ChromeOptions();
-        opts.addArguments("--no-sandbox", "--disable-dev-shm-usage", "--window-size=1280,900", "--auto-open-devtools-for-tabs");
-        opts.setExperimentalOption("detach", true);
+        boolean keepOpen = "true".equalsIgnoreCase(System.getenv("UI_LOGIN_DEBUG"));
+        
+        if (!keepOpen) {
+            // Run in headless mode for normal test execution
+            opts.addArguments("--headless", "--no-sandbox", "--disable-dev-shm-usage", "--window-size=1280,900");
+        } else {
+            // Debug mode - show browser with dev tools
+            opts.addArguments("--no-sandbox", "--disable-dev-shm-usage", "--window-size=1280,900", "--auto-open-devtools-for-tabs");
+            opts.setExperimentalOption("detach", true);
+        }
 
         ChromeDriver driver = new ChromeDriver(opts);
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
-
-        boolean keepOpen = "true".equalsIgnoreCase(System.getenv("UI_LOGIN_DEBUG"));
         
         try {
             driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));

@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="11" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-13T17:07:15 IST" name="BNG API Automation Suite" finished-at="2025-09-13T17:08:07 IST" duration-ms="52203">
+    <groups>
+      <group name="regression">
+        <method signature="ConfirmOrder.testConfirmOrder()[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmOrder" class="test.ConfirmOrder"/>
+        <method signature="ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmOrderWithPaymentType" class="test.ConfirmOrder"/>
+        <method signature="ConfirmOrder.testConfirmViaCC()[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmViaCC" class="test.ConfirmOrder"/>
+        <method signature="CreateOrder.testCreateCCOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateCCOrder" class="test.CreateOrder"/>
+        <method signature="CreateOrder.testCreateOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateOrder" class="test.CreateOrder"/>
+        <method signature="CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateOrderWithVatRate" class="test.CreateOrder"/>
+        <method signature="GetAllSkus.testGetAllSkus()[pri:0, instance:test.GetAllSkus@1757cd72]" name="testGetAllSkus" class="test.GetAllSkus"/>
+        <method signature="GetAllSkus.testGetAllSkusResponseStructure()[pri:0, instance:test.GetAllSkus@1757cd72]" name="testGetAllSkusResponseStructure" class="test.GetAllSkus"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="ConfirmOrder.testConfirmOrder()[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmOrder" class="test.ConfirmOrder"/>
+        <method signature="ConfirmOrder.testConfirmViaCC()[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmViaCC" class="test.ConfirmOrder"/>
+        <method signature="CreateOrder.testCreateCCOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateCCOrder" class="test.CreateOrder"/>
+        <method signature="CreateOrder.testCreateOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateOrder" class="test.CreateOrder"/>
+        <method signature="GetAllSkus.testGetAllSkus()[pri:0, instance:test.GetAllSkus@1757cd72]" name="testGetAllSkus" class="test.GetAllSkus"/>
+      </group> <!-- smoke -->
+      <group name="api">
+        <method signature="ConfirmOrder.testConfirmOrder()[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmOrder" class="test.ConfirmOrder"/>
+        <method signature="ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmOrderWithPaymentType" class="test.ConfirmOrder"/>
+        <method signature="ConfirmOrder.testConfirmViaCC()[pri:0, instance:test.ConfirmOrder@bccb269]" name="testConfirmViaCC" class="test.ConfirmOrder"/>
+        <method signature="CreateOrder.testCreateCCOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateCCOrder" class="test.CreateOrder"/>
+        <method signature="CreateOrder.testCreateOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateOrder" class="test.CreateOrder"/>
+        <method signature="CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb]" name="testCreateOrderWithVatRate" class="test.CreateOrder"/>
+        <method signature="GetAllSkus.testGetAllSkus()[pri:0, instance:test.GetAllSkus@1757cd72]" name="testGetAllSkus" class="test.GetAllSkus"/>
+        <method signature="GetAllSkus.testGetAllSkusResponseStructure()[pri:0, instance:test.GetAllSkus@1757cd72]" name="testGetAllSkusResponseStructure" class="test.GetAllSkus"/>
+      </group> <!-- api -->
+    </groups>
+    <test started-at="2025-09-13T17:07:15 IST" name="All Tests" finished-at="2025-09-13T17:08:07 IST" duration-ms="52203">
+      <class name="test.ConfirmOrder">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:52 IST" name="beforeTest" finished-at="2025-09-13T17:07:52 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ConfirmOrder.testConfirmOrder()[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:52 IST" name="setup" finished-at="2025-09-13T17:07:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testConfirmOrder()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:52 IST" name="testConfirmOrder" description="Test order confirmation functionality" finished-at="2025-09-13T17:07:56 IST" duration-ms="3677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmOrder -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:56 IST" name="afterTest" finished-at="2025-09-13T17:07:56 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConfirmOrder status=SUCCESS method=ConfirmOrder.testConfirmOrder()[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:56 IST" name="beforeTest" finished-at="2025-09-13T17:07:56 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:56 IST" name="setup" finished-at="2025-09-13T17:07:56 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:56 IST" name="testConfirmOrderWithPaymentType" description="Test order confirmation with different payment types" data-provider="paymentTypes" finished-at="2025-09-13T17:07:58 IST" duration-ms="2662" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[WALLET_PAYMENT]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[WALLET]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmOrderWithPaymentType -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:58 IST" name="afterTest" finished-at="2025-09-13T17:07:58 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConfirmOrderWithPaymentType status=SUCCESS method=ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:58 IST" name="beforeTest" finished-at="2025-09-13T17:07:58 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:58 IST" name="setup" finished-at="2025-09-13T17:07:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:07:58 IST" name="testConfirmOrderWithPaymentType" description="Test order confirmation with different payment types" data-provider="paymentTypes" finished-at="2025-09-13T17:08:01 IST" duration-ms="2698" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[CARD_PAYMENT]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[CARD]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code <201> but was <400>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code <201> but was <400>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+at core.client.OrderApiClient.confirmOrder(OrderApiClient.java:85)
+at test.OrderTestHelper.confirmOrder(OrderTestHelper.java:43)
+at test.OrderTestHelper.confirmOrder(OrderTestHelper.java:38)
+at test.ConfirmOrder.testConfirmOrderWithPaymentType(ConfirmOrder.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmOrderWithPaymentType -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:01 IST" name="afterTest" finished-at="2025-09-13T17:08:01 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConfirmOrderWithPaymentType status=FAILURE method=ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:01 IST" name="beforeTest" finished-at="2025-09-13T17:08:01 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:01 IST" name="setup" finished-at="2025-09-13T17:08:01 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:01 IST" name="testConfirmOrderWithPaymentType" description="Test order confirmation with different payment types" data-provider="paymentTypes" finished-at="2025-09-13T17:08:03 IST" duration-ms="2070" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[BANK_TRANSFER_PAYMENT]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[BANK_TRANSFER]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code <201> but was <400>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code <201> but was <400>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+at core.client.OrderApiClient.confirmOrder(OrderApiClient.java:85)
+at test.OrderTestHelper.confirmOrder(OrderTestHelper.java:43)
+at test.OrderTestHelper.confirmOrder(OrderTestHelper.java:38)
+at test.ConfirmOrder.testConfirmOrderWithPaymentType(ConfirmOrder.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmOrderWithPaymentType -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:03 IST" name="afterTest" finished-at="2025-09-13T17:08:03 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConfirmOrderWithPaymentType status=FAILURE method=ConfirmOrder.testConfirmOrderWithPaymentType(java.lang.String,java.lang.String)[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:03 IST" name="beforeTest" finished-at="2025-09-13T17:08:03 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ConfirmOrder.testConfirmViaCC()[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:03 IST" name="setup" finished-at="2025-09-13T17:08:03 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testConfirmViaCC()[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:03 IST" name="testConfirmViaCC" description="Test order confirmation via credit card with PAY_NOW payment type and discount" finished-at="2025-09-13T17:08:04 IST" duration-ms="1308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmViaCC -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.ConfirmOrder@bccb269]" started-at="2025-09-13T17:08:04 IST" name="afterTest" finished-at="2025-09-13T17:08:04 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConfirmViaCC status=SUCCESS method=ConfirmOrder.testConfirmViaCC()[pri:0, instance:test.ConfirmOrder@bccb269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- test.ConfirmOrder -->
+      <class name="test.GetAllSkus">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:05 IST" name="beforeTest" finished-at="2025-09-13T17:08:05 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=GetAllSkus.testGetAllSkus()[pri:0, instance:test.GetAllSkus@1757cd72] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:05 IST" name="setup" finished-at="2025-09-13T17:08:05 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllSkus()[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:05 IST" name="testGetAllSkus" description="Test get all SKUs API and compare with expected response" finished-at="2025-09-13T17:08:06 IST" duration-ms="1226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllSkus -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:06 IST" name="afterTest" finished-at="2025-09-13T17:08:06 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testGetAllSkus status=SUCCESS method=GetAllSkus.testGetAllSkus()[pri:0, instance:test.GetAllSkus@1757cd72] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:06 IST" name="beforeTest" finished-at="2025-09-13T17:08:06 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=GetAllSkus.testGetAllSkusResponseStructure()[pri:0, instance:test.GetAllSkus@1757cd72] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:06 IST" name="setup" finished-at="2025-09-13T17:08:06 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllSkusResponseStructure()[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:06 IST" name="testGetAllSkusResponseStructure" description="Test get all SKUs API response structure validation" finished-at="2025-09-13T17:08:07 IST" duration-ms="1507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllSkusResponseStructure -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.GetAllSkus@1757cd72]" started-at="2025-09-13T17:08:07 IST" name="afterTest" finished-at="2025-09-13T17:08:07 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testGetAllSkusResponseStructure status=SUCCESS method=GetAllSkus.testGetAllSkusResponseStructure()[pri:0, instance:test.GetAllSkus@1757cd72] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- test.GetAllSkus -->
+      <class name="test.CreateOrder">
+        <test-method is-config="true" signature="bootstrap()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:14 IST" name="bootstrap" finished-at="2025-09-13T17:07:15 IST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bootstrap -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:15 IST" name="beforeTest" finished-at="2025-09-13T17:07:15 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CreateOrder.testCreateCCOrder()[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:15 IST" name="setup" finished-at="2025-09-13T17:07:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateCCOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:15 IST" name="testCreateCCOrder" description="Test order creation with CC organization ID" finished-at="2025-09-13T17:07:45 IST" duration-ms="30023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateCCOrder -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:45 IST" name="afterTest" finished-at="2025-09-13T17:07:45 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreateCCOrder status=SUCCESS method=CreateOrder.testCreateCCOrder()[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:45 IST" name="beforeTest" finished-at="2025-09-13T17:07:45 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CreateOrder.testCreateOrder()[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:45 IST" name="setup" finished-at="2025-09-13T17:07:45 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateOrder()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:45 IST" name="testCreateOrder" description="Test order creation functionality" finished-at="2025-09-13T17:07:47 IST" duration-ms="1840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateOrder -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:47 IST" name="afterTest" finished-at="2025-09-13T17:07:47 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreateOrder status=SUCCESS method=CreateOrder.testCreateOrder()[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:47 IST" name="beforeTest" finished-at="2025-09-13T17:07:47 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:47 IST" name="setup" finished-at="2025-09-13T17:07:47 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:47 IST" name="testCreateOrderWithVatRate" description="Test order creation with different VAT rates" data-provider="vatRates" finished-at="2025-09-13T17:07:48 IST" duration-ms="1179" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[VAT_0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateOrderWithVatRate -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:48 IST" name="afterTest" finished-at="2025-09-13T17:07:48 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreateOrderWithVatRate status=SUCCESS method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:48 IST" name="beforeTest" finished-at="2025-09-13T17:07:48 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:48 IST" name="setup" finished-at="2025-09-13T17:07:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:48 IST" name="testCreateOrderWithVatRate" description="Test order creation with different VAT rates" data-provider="vatRates" finished-at="2025-09-13T17:07:49 IST" duration-ms="1219" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[VAT_10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateOrderWithVatRate -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:49 IST" name="afterTest" finished-at="2025-09-13T17:07:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreateOrderWithVatRate status=SUCCESS method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:49 IST" name="beforeTest" finished-at="2025-09-13T17:07:49 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:49 IST" name="setup" finished-at="2025-09-13T17:07:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:49 IST" name="testCreateOrderWithVatRate" description="Test order creation with different VAT rates" data-provider="vatRates" finished-at="2025-09-13T17:07:51 IST" duration-ms="1321" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[VAT_20]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[20]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateOrderWithVatRate -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:51 IST" name="afterTest" finished-at="2025-09-13T17:07:51 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreateOrderWithVatRate status=SUCCESS method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:51 IST" name="beforeTest" finished-at="2025-09-13T17:07:51 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:51 IST" name="setup" finished-at="2025-09-13T17:07:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:51 IST" name="testCreateOrderWithVatRate" description="Test order creation with different VAT rates" data-provider="vatRates" finished-at="2025-09-13T17:07:52 IST" duration-ms="1214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[VAT_25]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[25]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateOrderWithVatRate -->
+        <test-method is-config="true" signature="afterTest(org.testng.ITestResult)[pri:0, instance:test.CreateOrder@3eb738bb]" started-at="2025-09-13T17:07:52 IST" name="afterTest" finished-at="2025-09-13T17:07:52 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreateOrderWithVatRate status=SUCCESS method=CreateOrder.testCreateOrderWithVatRate(java.lang.String,int)[pri:0, instance:test.CreateOrder@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- test.CreateOrder -->
+    </test> <!-- All Tests -->
+  </suite> <!-- BNG API Automation Suite -->
+</testng-results>

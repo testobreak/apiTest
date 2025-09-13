@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BNG API Automation Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <parameter name="environment" value="alpha"/>
+  <parameter name="browser" value="chrome"/>
+  <parameter name="organization-id" value="a27b6351-c716-4ea5-b2f5-ca0c23e36410"/>
+  <listeners>
+    <listener class-name="org.testng.reporters.XMLReporter"/>
+  </listeners>
+  <test thread-count="5" name="Smoke Tests(failed)" verbose="2">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="test.CreateOrder">
+        <methods>
+          <include name="bootstrap"/>
+          <include name="testCreateOrder"/>
+        </methods>
+      </class> <!-- test.CreateOrder -->
+    </classes>
+  </test> <!-- Smoke Tests(failed) -->
+  <test thread-count="5" name="Regression Tests(failed)" verbose="2">
+    <groups>
+      <run>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="test.CreateOrder">
+        <methods>
+          <include name="bootstrap"/>
+          <include name="testCreateOrderWithDifferentVatRates"/>
+          <include name="testCreateOrder"/>
+        </methods>
+      </class> <!-- test.CreateOrder -->
+    </classes>
+  </test> <!-- Regression Tests(failed) -->
+  <test thread-count="5" name="API Tests(failed)" verbose="2">
+    <groups>
+      <run>
+        <include name="api"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="test.CreateOrder">
+        <methods>
+          <include name="bootstrap"/>
+          <include name="testCreateOrderWithDifferentVatRates"/>
+          <include name="testCreateOrder"/>
+        </methods>
+      </class> <!-- test.CreateOrder -->
+    </classes>
+  </test> <!-- API Tests(failed) -->
+</suite> <!-- Failed suite [BNG API Automation Suite] -->
